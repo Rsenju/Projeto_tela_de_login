@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Faça login no PetFinder e encontre seu amigo peludo. Plataforma segura para adoção e localização de pets.">
+    <meta name="keywords" content="PetFinder, login, adoção de pets, encontrar animais, plataforma pet">
+    <meta name="author" content="PetFinder Team">
+
+    <meta property="og:title" content="Login - PetFinder">
+    <meta property="og:description" content="Encontre seu amigo peludo hoje mesmo!">
+    <meta property="og:image" content="img/Logo_Pet_fundo_azul.png">
+    <meta property="og:url" content="https://petfinder.com/login">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <title>Login - PetFinder</title>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "PetFinder",
+      "url": "https://petfinder.com",
+      "description": "Plataforma para encontrar e adotar pets."
+    }
+    </script>
+
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style_login.css">
+</head>
+
+<body>
+    <header>
+        <main class="container" role="main">
+            <section aria-labelledby="welcome-heading">
+                <div class="logo">
+                    <img src="img/Logo_Pet_fundo_azul.png" alt="Logo do PetFinder" loading="lazy">
+                </div>
+                <div class="welcome-message">
+                    <h1 id="welcome-heading">Bem-vindo ao PetFinder</h1>
+                    <p>Encontre seu amigo peludo hoje mesmo!</p>
+                </div>
+            </section>
+
+            <section aria-labelledby="login-heading">
+                <div class="login-form">
+                    <h2 id="login-heading">Login</h2>
+
+                    <form action="dashboard.html" method="post" aria-describedby="form-description">
+                        <p id="form-description" class="sr-only">Preencha seu email e senha para acessar a conta.</p>
+
+                        <div class="input-group">
+                            <label for="email">Email</label>
+                            <i class='bx bx-user'></i>
+                            <input type="email" id="email" name="email" placeholder="Digite seu email" required aria-describedby="email-error">
+                            <span id="email-error" class="error-message" aria-live="polite"></span>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="password">Senha</label>
+                            <div class="password-wrapper">
+                                <input type="password" id="password" name="password" placeholder="Digite sua senha" required aria-describedby="password-error">
+                                <i class='bx bx-hide toggle-password' id="togglePassword" aria-label="Mostrar ou ocultar senha"></i>
+                            </div>
+                            <span id="password-error" class="error-message" aria-live="polite"></span>
+                        </div>
+
+                        <button type="submit" class="btn-cta" aria-label="Entrar na conta">
+                            <i class="bx bx-log-in"></i> Entrar
+                        </button>
+                    </form>
+
+                    <p class="signup-link">Não tem uma conta? <a href="#">Registre-se</a></p>
+                </div>
+            </section>
+        </main>
+    </header>
+
+    <script src="script.js"></script>
+</body>
+</html>
